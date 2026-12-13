@@ -1,0 +1,9 @@
+{
+  "product": "KAMIKAZE",
+  "version": "1.0.0",
+  "payload": "payload.js",
+  "sha256": "REPLACE_WITH_SHA256_HEX",
+  "signature": "REPLACE_WITH_ED25519_SIGNATURE_BASE64",
+  "signature_algorithm": "Ed25519",
+  "encoding": "utf-8"
+}
